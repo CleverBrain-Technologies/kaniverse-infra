@@ -1,0 +1,22 @@
+version: "3.8"
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: cleverbrain-mysql
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: Brainy123
+      MYSQL_DATABASE: kaniverse_v2
+      MYSQL_USER: kaniverse_user
+      MYSQL_PASSWORD: Brainy123
+    ports:
+      - "3306:3306"
+    volumes:
+      - ./mysql_data:/var/lib/mysql
+      - ./DB_scripts/Scripts.sql:/docker-entrypoint-initdb.d/Scripts.sql
+    networks:
+      - clever_net
+
+networks:
+  clever_net:
+    external: true

@@ -4,10 +4,10 @@ services:
     container_name: cleverbrain-mysql
     restart: unless-stopped
     environment:
-      MYSQL_ROOT_PASSWORD: Brainy123
+      MYSQL_ROOT_PASSWORD: Fm49-wTFDPb
       MYSQL_DATABASE: kaniverse_v2
       MYSQL_USER: kaniverse_user
-      MYSQL_PASSWORD: Brainy123
+      MYSQL_PASSWORD: Brainy2025$
     ports:
       - "3306:3306"
     volumes:
